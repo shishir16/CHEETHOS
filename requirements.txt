@@ -1,0 +1,2 @@
+# CHEETHOS — Python dependencies
+textual>=1.0.0

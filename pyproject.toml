@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cheethos"
+version = "1.0.0"
+description = "CHEETHOS — Cheetah + Ethos. Fast TUI syntax references for Python, JavaScript/Node, Java, and C/C++"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "SHISHIR KUMAR", email = "shishir.sahay@gmail.com" },
+]
+dependencies = [
+    "textual>=1.0.0",
+]
+
+[project.scripts]
+cheethos = "cheethos.app:run"
+
+[tool.setuptools.packages.find]
+include = ["cheethos*"]
